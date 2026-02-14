@@ -1,0 +1,4 @@
+body{ background:black; color:white; text-align:center; font-family:cursive; overflow:hidden; } hl{ margin-top:20%; font-size:45px; color:pink; animation: glow 2s infinite alternate; } @keyframes glow{ from{ text-shadow:0 0 10px red; } to{ text-shadow:0 0 40px pink; } } .heart{ position:fixed; font-size:25px; color:red; animation: fall 5s linear infinite; } @keyframes fall{ 0%{top:-10%;opacity:1;} 100% {top:100%;opacity:0;} }
+setInterval(()=>{ let
+
+heart=document.createElement("div"); heart.innerHTML=""; heart.className="heart"; heart.style.left=Math.random()*100+"vw"; heart.style.animationDuration=(Math.random()*3 +2)+"s"; document.body.appendChild(heart); setTimeout(()=>heart.remove(),5000); },300);
